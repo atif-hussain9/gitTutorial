@@ -1,2 +1,3 @@
 This is a sample text file, text is ok.
 The file updating.
+update directly on remote repo.
